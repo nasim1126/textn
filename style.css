@@ -1,0 +1,5 @@
+.compare-link {
+    display: flex;
+    flex-direction: column; /* قرار دادن عناصر به صورت عمودی */
+    align-items: center; /* تراز وسط */
+    text-align: center; /* تراز وسط برای عنوان */
